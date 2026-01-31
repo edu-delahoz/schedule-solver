@@ -1,0 +1,831 @@
+[
+  {
+    "code": "2508303",
+    "name": "Matemáticas Discretas II",
+    "groups": [
+      {
+        "groupId": "1",
+        "cupoMaximo": 10,
+        "cupoDisponible": 10,
+        "profesor": "Uribe Guerra Gabriel Dari",
+        "rawText": "UDE@ WV16-18",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 16,
+            "end": 18,
+            "location": "UDE@",
+            "raw": "WV16-18"
+          }
+        ]
+      },
+      {
+        "groupId": "2",
+        "cupoMaximo": 20,
+        "cupoDisponible": 20,
+        "profesor": "Vasquez Echavarria Clara",
+        "rawText": "19320 WV8-10",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 8,
+            "end": 10,
+            "location": "19320",
+            "raw": "WV8-10"
+          }
+        ]
+      },
+      {
+        "groupId": "3",
+        "cupoMaximo": 20,
+        "cupoDisponible": 20,
+        "profesor": "Moreno Lopez Uriel",
+        "rawText": "INGENIA LW6-8",
+        "meetings": [
+          {
+            "days": [
+              "L",
+              "I"
+            ],
+            "start": 6,
+            "end": 8,
+            "location": "INGENIA",
+            "raw": "LW6-8"
+          }
+        ]
+      },
+      {
+        "groupId": "4",
+        "cupoMaximo": 0,
+        "cupoDisponible": 0,
+        "profesor": "Uribe Guerra Gabriel Dari",
+        "rawText": "UDE@ MJ10-12",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 10,
+            "end": 12,
+            "location": "UDE@",
+            "raw": "MJ10-12"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "2508507",
+    "name": "Est D Datos y Laboratorio",
+    "groups": [
+      {
+        "groupId": "1",
+        "cupoMaximo": 20,
+        "cupoDisponible": 20,
+        "profesor": "Montoya Gomez Edison Alej",
+        "rawText": "18325 LM10-12; 19217 V12-14",
+        "meetings": [
+          {
+            "days": [
+              "L",
+              "M"
+            ],
+            "start": 10,
+            "end": 12,
+            "location": "18325",
+            "raw": "LM10-12"
+          },
+          {
+            "days": [
+              "V"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "19217",
+            "raw": "V12-14"
+          }
+        ]
+      },
+      {
+        "groupId": "2",
+        "cupoMaximo": 20,
+        "cupoDisponible": 20,
+        "profesor": "Lopera Lopera Oscar Camil",
+        "rawText": "19309 MWV6-8",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "I",
+              "V"
+            ],
+            "start": 6,
+            "end": 8,
+            "location": "19309",
+            "raw": "MWV6-8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "2508508",
+    "name": "Teo D Leng y Laboratorio",
+    "groups": [
+      {
+        "groupId": "1",
+        "cupoMaximo": 25,
+        "cupoDisponible": 25,
+        "profesor": "Angel Correa Ruben Dario",
+        "rawText": "19311 LWV16-18",
+        "meetings": [
+          {
+            "days": [
+              "L",
+              "I",
+              "V"
+            ],
+            "start": 16,
+            "end": 18,
+            "location": "19311",
+            "raw": "LWV16-18"
+          }
+        ]
+      },
+      {
+        "groupId": "2",
+        "cupoMaximo": 10,
+        "cupoDisponible": 10,
+        "profesor": null,
+        "rawText": "UDE@ L10-14 J12-14",
+        "meetings": [
+          {
+            "days": [
+              "L"
+            ],
+            "start": 10,
+            "end": 14,
+            "location": "UDE@",
+            "raw": "L10-14"
+          },
+          {
+            "days": [
+              "J"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "UDE@",
+            "raw": "J12-14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "2508610",
+    "name": "Comunicacio y Laboratorio",
+    "groups": [
+      {
+        "groupId": "1",
+        "cupoMaximo": 25,
+        "cupoDisponible": 25,
+        "profesor": "Zapata Valle Camilo Andre",
+        "rawText": "18325 M18-20 S8-12",
+        "meetings": [
+          {
+            "days": [
+              "M"
+            ],
+            "start": 18,
+            "end": 20,
+            "location": "18325",
+            "raw": "M18-20"
+          },
+          {
+            "days": [
+              "S"
+            ],
+            "start": 8,
+            "end": 12,
+            "location": "18325",
+            "raw": "S8-12"
+          }
+        ]
+      },
+      {
+        "groupId": "2",
+        "cupoMaximo": 30,
+        "cupoDisponible": 30,
+        "profesor": "Marin Lopera Gustavo Andr",
+        "rawText": "18325 V8-14",
+        "meetings": [
+          {
+            "days": [
+              "V"
+            ],
+            "start": 8,
+            "end": 14,
+            "location": "18325",
+            "raw": "V8-14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "2508701",
+    "name": "Fundament D Investigación",
+    "groups": [
+      {
+        "groupId": "1",
+        "cupoMaximo": 15,
+        "cupoDisponible": 15,
+        "profesor": "Ortega Lobo Oscar",
+        "rawText": "INGENIA W6-10",
+        "meetings": [
+          {
+            "days": [
+              "I"
+            ],
+            "start": 6,
+            "end": 10,
+            "location": "INGENIA",
+            "raw": "W6-10"
+          }
+        ]
+      },
+      {
+        "groupId": "2",
+        "cupoMaximo": 0,
+        "cupoDisponible": 0,
+        "profesor": "Perez Patiño Ana Lucia",
+        "rawText": "UDE@ MJ8-10",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 8,
+            "end": 10,
+            "location": "UDE@",
+            "raw": "MJ8-10"
+          }
+        ]
+      },
+      {
+        "groupId": "3",
+        "cupoMaximo": 15,
+        "cupoDisponible": 15,
+        "profesor": "Perez Patiño Ana Lucia",
+        "rawText": "19211 MJ12-14",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "19211",
+            "raw": "MJ12-14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "2508841",
+    "name": "Ges D Proy D Sis D Inform",
+    "groups": [
+      {
+        "groupId": "2",
+        "cupoMaximo": 25,
+        "cupoDisponible": 25,
+        "profesor": "Sierra Tamayo Paola Andre",
+        "rawText": "UDE@ M12-14; 19219 W6-8",
+        "meetings": [
+          {
+            "days": [
+              "M"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "UDE@",
+            "raw": "M12-14"
+          },
+          {
+            "days": [
+              "I"
+            ],
+            "start": 6,
+            "end": 8,
+            "location": "19219",
+            "raw": "W6-8"
+          }
+        ]
+      },
+      {
+        "groupId": "3",
+        "cupoMaximo": 10,
+        "cupoDisponible": 10,
+        "profesor": "Cespedes Toro Catalina M",
+        "rawText": "UDE@ M12-14 J10-12",
+        "meetings": [
+          {
+            "days": [
+              "M"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "UDE@",
+            "raw": "M12-14"
+          },
+          {
+            "days": [
+              "J"
+            ],
+            "start": 10,
+            "end": 12,
+            "location": "UDE@",
+            "raw": "J10-12"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "2555221",
+    "name": "Álgebra Lineal",
+    "groups": [
+      {
+        "groupId": "1",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "INGENIA MJ6-8",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 6,
+            "end": 8,
+            "location": "INGENIA",
+            "raw": "MJ6-8"
+          }
+        ]
+      },
+      {
+        "groupId": "2",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "INGENIA MJ8-10",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 8,
+            "end": 10,
+            "location": "INGENIA",
+            "raw": "MJ8-10"
+          }
+        ]
+      },
+      {
+        "groupId": "3",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "INGENIA MJ10-12",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 10,
+            "end": 12,
+            "location": "INGENIA",
+            "raw": "MJ10-12"
+          }
+        ]
+      },
+      {
+        "groupId": "4",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "19216 MJ12-14",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "19216",
+            "raw": "MJ12-14"
+          }
+        ]
+      },
+      {
+        "groupId": "5",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "10110 MJ12-14",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "10110",
+            "raw": "MJ12-14"
+          }
+        ]
+      },
+      {
+        "groupId": "6",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": null,
+        "meetings": []
+      },
+      {
+        "groupId": "7",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "19220 MJ14-16",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 14,
+            "end": 16,
+            "location": "19220",
+            "raw": "MJ14-16"
+          }
+        ]
+      },
+      {
+        "groupId": "8",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "INGENIA MJ14-16",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 14,
+            "end": 16,
+            "location": "INGENIA",
+            "raw": "MJ14-16"
+          }
+        ]
+      },
+      {
+        "groupId": "9",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "19208 MJ16-18",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 16,
+            "end": 18,
+            "location": "19208",
+            "raw": "MJ16-18"
+          }
+        ]
+      },
+      {
+        "groupId": "10",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "10106 MJ16-18",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 16,
+            "end": 18,
+            "location": "10106",
+            "raw": "MJ16-18"
+          }
+        ]
+      },
+      {
+        "groupId": "11",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "INGENIA WV6-8",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 6,
+            "end": 8,
+            "location": "INGENIA",
+            "raw": "WV6-8"
+          }
+        ]
+      },
+      {
+        "groupId": "12",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "INGENIA WV10-12",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 10,
+            "end": 12,
+            "location": "INGENIA",
+            "raw": "WV10-12"
+          }
+        ]
+      },
+      {
+        "groupId": "13",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "INGENIA WV10-12",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 10,
+            "end": 12,
+            "location": "INGENIA",
+            "raw": "WV10-12"
+          }
+        ]
+      },
+      {
+        "groupId": "14",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "10110 WV12-14",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "10110",
+            "raw": "WV12-14"
+          }
+        ]
+      },
+      {
+        "groupId": "15",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "19211 WV12-14",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "19211",
+            "raw": "WV12-14"
+          }
+        ]
+      },
+      {
+        "groupId": "16",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "10106 WV12-14",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "10106",
+            "raw": "WV12-14"
+          }
+        ]
+      },
+      {
+        "groupId": "17",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "INGENIA WV12-14",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "INGENIA",
+            "raw": "WV12-14"
+          }
+        ]
+      },
+      {
+        "groupId": "18",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "21212 WV12-14",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "21212",
+            "raw": "WV12-14"
+          }
+        ]
+      },
+      {
+        "groupId": "19",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "19310 WV12-14",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 12,
+            "end": 14,
+            "location": "19310",
+            "raw": "WV12-14"
+          }
+        ]
+      },
+      {
+        "groupId": "20",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "19222 WV14-16",
+        "meetings": [
+          {
+            "days": [
+              "I",
+              "V"
+            ],
+            "start": 14,
+            "end": 16,
+            "location": "19222",
+            "raw": "WV14-16"
+          }
+        ]
+      },
+      {
+        "groupId": "21",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "19212 W14-16; 19218 V14-16",
+        "meetings": [
+          {
+            "days": [
+              "I"
+            ],
+            "start": 14,
+            "end": 16,
+            "location": "19212",
+            "raw": "W14-16"
+          },
+          {
+            "days": [
+              "V"
+            ],
+            "start": 14,
+            "end": 16,
+            "location": "19218",
+            "raw": "V14-16"
+          }
+        ]
+      },
+      {
+        "groupId": "22",
+        "cupoMaximo": 35,
+        "cupoDisponible": 35,
+        "profesor": null,
+        "rawText": "19211 V16-18; 19218 W16-18",
+        "meetings": [
+          {
+            "days": [
+              "V"
+            ],
+            "start": 16,
+            "end": 18,
+            "location": "19211",
+            "raw": "V16-18"
+          },
+          {
+            "days": [
+              "I"
+            ],
+            "start": 16,
+            "end": 18,
+            "location": "19218",
+            "raw": "W16-18"
+          }
+        ]
+      },
+      {
+        "groupId": "60",
+        "cupoMaximo": 30,
+        "cupoDisponible": 30,
+        "profesor": "Cogollo Correa Jaider Lui",
+        "rawText": "MJ17-19",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 17,
+            "end": 19,
+            "location": null,
+            "raw": "MJ17-19"
+          }
+        ]
+      },
+      {
+        "groupId": "69",
+        "cupoMaximo": 5,
+        "cupoDisponible": 5,
+        "profesor": null,
+        "rawText": "UDE@ MJ16-18",
+        "meetings": [
+          {
+            "days": [
+              "M",
+              "J"
+            ],
+            "start": 16,
+            "end": 18,
+            "location": "UDE@",
+            "raw": "MJ16-18"
+          }
+        ]
+      }
+    ]
+  }
+]
