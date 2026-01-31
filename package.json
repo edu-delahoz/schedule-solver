@@ -1,0 +1,29 @@
+{
+  "name": "schedule-solver",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/adapters/cli/index.ts",
+    "run": "tsx src/adapters/cli/index.ts",
+    "test": "echo \"No tests yet\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edu-delahoz/schedule-solver.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/edu-delahoz/schedule-solver/issues"
+  },
+  "homepage": "https://github.com/edu-delahoz/schedule-solver#readme",
+  "devDependencies": {
+    "@types/node": "^25.1.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

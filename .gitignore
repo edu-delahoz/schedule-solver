@@ -1,0 +1,15 @@
+# --- Codex / Agent workflow (local only) ---
+AGENTS.md
+notes/
+notes/**
+
+# (opcional) si también guardas prompts sueltos con extensión común
+*.prompt.md
+*.codex.md
+
+# Node / build artifacts
+node_modules/
+dist/
+.out/
+.DS_Store
+.env
